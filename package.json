@@ -132,20 +132,20 @@
   },
   "devDependencies": {
     "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "esbuild": "^0.28.2",
     "esbuild-plugin-solid": "^0.6.0",
-    "jsdom": "^31.0.1",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2008",
+    "jsdom": "^31.2.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "solid-js": "^1.9.20",
     "tsup": "^9.0.0",
     "tsup-preset-solid": "^2.2.0",
     "typescript": "6.0.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.2",
     "vite-plugin-solid": "^2.11.17",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "solid-js": "^1.6.0"
