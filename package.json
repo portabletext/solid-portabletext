@@ -131,7 +131,7 @@
     "@portabletext/types": "^4.0.2"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.0.3",
     "esbuild": "^0.28.2",
     "esbuild-plugin-solid": "^0.6.0",
