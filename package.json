@@ -139,7 +139,7 @@
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "oxlint-tsgolint": "^7.0.2008",
-    "solid-js": "^1.9.20",
+    "solid-js": "^2.0.6",
     "tsup": "^9.0.0",
     "tsup-preset-solid": "^2.2.0",
     "typescript": "6.0.3",
@@ -148,7 +148,7 @@
     "vitest": "^5.1.1"
   },
   "peerDependencies": {
-    "solid-js": "^1.6.0"
+    "solid-js": "^1.6.0 || ^2.0.0"
   },
   "packageManager": "pnpm@12.23.0"
 }
