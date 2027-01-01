@@ -150,5 +150,5 @@
   "peerDependencies": {
     "solid-js": "^1.6.0"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.31.0"
 }
